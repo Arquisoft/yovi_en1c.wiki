@@ -13,7 +13,7 @@ Fernando Cachón Alonso
 
 ## Agreements (open issues)
 - Construction of the repository in github (Fernando) (https://github.com/Arquisoft/yovi_en1c/issues/1)
-- Review on the structure of the current project (Javier) ()
+- Review on the structure of the current project (Javier) (https://github.com/Arquisoft/yovi_en1c/issues/2#issue-3885514267)
 - Research about the use of Rust in the project (Andrés) ()
 - Database options (Elif) ()
 - Explanation / research about the game Y (Joona) ()
