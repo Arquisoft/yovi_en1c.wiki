@@ -9,7 +9,14 @@
 - Joona Santeri Pikkarainen
 
 ## Agreements (open issues)
+- Construction of the repository in github (Fer)
+- Review on the structure of the current project (Javi)
+- Research about the use of Rust in the project (Andres)
+- Database options (Elif)
+- Explanation / research about the game Y (Joona)
 
 ## Review of past tasks / meetings (links to issues & pull requests)
+No past meetings nor tasks.
 
 ## Description of the decisions taken 
+The first meeting included the start of
