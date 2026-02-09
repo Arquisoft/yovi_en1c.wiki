@@ -46,7 +46,7 @@ Nature of the game.
 ## ✅ Description of the Decisions Taken
 Usage of the database MongoDB for the storage of vital data of the application.
 
-We have agreed to have 1 member to review them in order to not get into the caos of having a lot of people over the same code neither expending extra time we could expend more efficiently. 
+We have agreed to have 1 member to review the pull request in order to not get into the caos of having a lot of people over the same code neither expending extra time we could expend more efficiently. 
 
 
 ---
