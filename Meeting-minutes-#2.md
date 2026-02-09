@@ -30,12 +30,16 @@ Ideas of how to store the board via json files and some options for the database
 Closed Issues:
 Define Pull Request review guidelines. 
 🔗 [Related issue](https://github.com/Arquisoft/yovi_en1c/issues/6)
+
 Structure of the project. 
 🔗 [Related issue](https://github.com/Arquisoft/yovi_en1c/issues/2)
+
 Use of Rust programming. language 
 🔗 [Related issue](https://github.com/Arquisoft/yovi_en1c/issues/3)
+
 Nature of the game. 
 🔗 [Related issue](https://github.com/Arquisoft/yovi_en1c/issues/5)
+
 
 ---
 
