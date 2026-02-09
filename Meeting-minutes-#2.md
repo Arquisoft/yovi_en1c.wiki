@@ -52,4 +52,5 @@ We have agreed to have 1 member to review them in order to not get into the caos
 
 ## 📅 Next Steps
 Creation of the different parts of the documentation.
+
 Start using the new technologies in order to get acquainted with them.
