@@ -28,6 +28,7 @@ Explanation of the main rule of the Y game its board and possible alternative in
 Ideas of how to store the board via json files and some options for the database
 
 Closed Issues:
+
 Define Pull Request review guidelines. 
 🔗 [Related issue](https://github.com/Arquisoft/yovi_en1c/issues/6)
 
@@ -40,6 +41,8 @@ Use of Rust programming. language
 Nature of the game. 
 🔗 [Related issue](https://github.com/Arquisoft/yovi_en1c/issues/5)
 
+Researching the graph database structure.
+🔗 [Related issue](https://github.com/Arquisoft/yovi_en1c/issues/4)
 
 ---
 
