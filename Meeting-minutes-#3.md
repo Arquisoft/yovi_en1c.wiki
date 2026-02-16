@@ -42,4 +42,4 @@ Joona Santeri Pikkarainen
 * Connect web app with Rust (Javier)
 * Self-report of the team work and contributions will be written before the next lab by ______ (Insert group member here)
 * Rest of the team members will check and suggest modifications to the self-report
-* Joona will push his parts of documentation to the github
+* Joona will push his parts of documentation to the github and write the fourth section of the documentation
