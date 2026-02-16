@@ -6,7 +6,7 @@ Joona Pikkarainen
 ---
 
 ## 👥 Participants
-* Fernando Cachón Alonso
+* Fernando Cachón Alonso <br>
 * Javier Yáñez Luzón
 * Andrés Álvarez Fernández
 * Elif Busra Caylan
