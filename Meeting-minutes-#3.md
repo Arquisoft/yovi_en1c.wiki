@@ -6,11 +6,11 @@ Joona Pikkarainen
 ---
 
 ## 👥 Participants
-Fernando Cachón Alonso
-Javier Yáñez Luzón
-Andrés Álvarez Fernández
-Elif Busra Caylan
-Joona Santeri Pikkarainen
+* Fernando Cachón Alonso
+* Javier Yáñez Luzón
+* Andrés Álvarez Fernández
+* Elif Busra Caylan
+* Joona Santeri Pikkarainen
 
 ---
 
