@@ -16,7 +16,7 @@ Joona Santeri Pikkarainen
 
 ## 📌 Agreements (Open Issues)
 * Divide work for the rest of the documentation. 
-  🔗 [[Related issue](link)](https://github.com/Arquisoft/yovi_en1c/issues/8)
+  🔗 (https://github.com/Arquisoft/yovi_en1c/issues/8)
 
 ---
 
