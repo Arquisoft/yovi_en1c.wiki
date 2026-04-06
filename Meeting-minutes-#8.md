@@ -1,4 +1,4 @@
-# 📝 Minutes #7 (23/03/2026)
+# 📝 Minutes #8 (23/03/2026)
 
 ### ✍️ Writer
 **Joona Pikkarainen**
